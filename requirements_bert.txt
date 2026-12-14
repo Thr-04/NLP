@@ -1,0 +1,16 @@
+# Python 3.11; install torch==2.9.1 from the official cu126 index separately.
+numpy==1.26.4
+scipy==1.11.4
+scikit-learn==1.2.2
+joblib==1.2.0
+transformers==4.57.6
+accelerate==1.10.1
+datasets==3.6.0
+pyarrow==20.0.0
+evaluate==0.4.3
+pandas==2.2.3
+matplotlib==3.9.4
+seaborn==0.13.2
+tqdm==4.67.1
+safetensors==0.6.2
+ipykernel==6.29.5

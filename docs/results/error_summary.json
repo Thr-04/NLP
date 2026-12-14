@@ -1,0 +1,10 @@
+{
+  "n_test": 4316,
+  "outcomes": {
+    "两者都对": 2088,
+    "BERT修正TF-IDF": 1042,
+    "BERT新增错误": 536,
+    "两者都错": 650
+  },
+  "net_additional_correct": 506
+}

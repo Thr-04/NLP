@@ -1,0 +1,29 @@
+# Local Python environments, caches and editor settings
+/.venv/
+/venv/
+/.cache/
+/.downloads/
+/.pip-cache/
+/.idea/
+/.vscode/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.py[cod]
+*.log
+/.env
+/.env.*
+!/.env.example
+
+# Data and model files are obtained separately.
+/afqmc_public/
+/models/
+*.whl
+*.safetensors
+*.joblib
+
+# The fixed split is versioned. Published summaries live in docs/results/.
+/artifacts/*
+!/artifacts/tfidf/
+/artifacts/tfidf/*
+!/artifacts/tfidf/split_manifest.csv
